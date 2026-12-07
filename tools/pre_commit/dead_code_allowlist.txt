@@ -436,7 +436,6 @@ vllm/v1/kv_offload/fs/gds/cufile_bindings.py:unused-attribute:CUfileBoolConfigPa
 vllm/v1/kv_offload/fs/gds/cufile_bindings.py:unused-function:cuFileBufDeregister
 vllm/v1/kv_offload/fs/gds/cufile_bindings.py:unused-function:cuFileBufRegister
 vllm/v1/kv_offload/fs/worker.py:unused-class:StreamCompletion
-vllm/v1/kv_offload/tiering/base.py:unused-attribute:SecondaryTierManager._offloading_spec
 vllm/v1/kv_offload/tiering/example/manager.py:unused-attribute:ExampleSecondaryTierManager._chunk_size
 vllm/v1/kv_offload/tiering/kvcr/manager.py:unused-method:_VllmKeyAdapter.encode_to_framework
 vllm/v1/metrics/loggers.py:unused-attribute:PerEngineStatLoggerAdapter.engine_indexes

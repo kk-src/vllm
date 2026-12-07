@@ -177,8 +177,8 @@ Files are named by block content hash, so blocks written by an earlier run or by
 | `blocks_per_chunk` | no | `1` | both | Offloaded chunk size in GPU blocks; must be > 0. Alternative to `block_size` for models whose KV cache groups have different block sizes. |
 | `eviction_policy` | no | `lru` | both | Primary tier policy: built-in `lru`/`arc`, or a custom `CachePolicy` name (see [Custom Eviction Policies](#custom-eviction-policies)). |
 | `cache_policy_module_path` | no | — | both | Python import path for a custom `CachePolicy` not in the built-in registry. Required only when `eviction_policy` is not built-in and wasn't pre-registered via `CachePolicyFactory` (advanced). |
-| `store_threshold` | no | `0` | single-tier | Min lookups before a block is offloaded. Values ≥ 2 are rejected by `TieringOffloadingSpec`. |
-| `max_tracker_size` | no | `64000` | single-tier | Max entries in the lookup tracker. |
+| `store_threshold` | no | `0` | single-tier | Min store offers before a block is offloaded. Values ≥ 2 are rejected by `TieringOffloadingSpec`. |
+| `max_tracker_size` | no | `64000` | single-tier | Max entries in the store-offer tracker. |
 | `async_init` | no | `false` | both | Prepare the CPU tier in the background; with Tiering, register P2P and object storage memory after every worker is ready. See [Background initialization](#background-initialization). CUDA and XPU only. |
 | `async_init_pin_pace` | no | `2.0` | both | Pause after each background pin call, as a multiple of its duration. |
 | `secondary_tiers` | no | `[]` | multi-tier | List of secondary tier configs (see below). |
